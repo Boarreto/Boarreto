@@ -32,6 +32,7 @@ ordens de produção.
 **Qualidade:** pytest · Vitest · Playwright · GitHub Actions · gitleaks<br/>
 **Dados:** SQL · DBeaver · noções de conciliação via arquivos EDI<br/>
 **Outros:** integrações com APIs REST · uso de agentes de IA no desenvolvimento
+(e estudando .NET e C# desenvolvendo sistema de academia)
 
 ---
 
