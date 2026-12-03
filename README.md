@@ -1,6 +1,5 @@
 # Olá, eu sou o Vitor Boarreto 👋
 
-Desenvolvedor full stack com foco em **sistemas de gestão e integrações**.
 Gosto de pegar processos que vivem em planilha e transformá-los em aplicações
 automatizadas, de ponta a ponta: banco de dados, API e interface.
 
