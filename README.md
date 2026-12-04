@@ -8,7 +8,7 @@ planilhas e estou desenvolvendo, como único desenvolvedor, um sistema completo
 de gestão da produção, estoque e custos. Também cuido dos lançamentos de
 ordens de produção.
 
-### 🤖 Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 <p>
   <img alt="Python" title="Python" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" />&nbsp;
