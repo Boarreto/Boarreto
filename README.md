@@ -77,7 +77,7 @@ Em piloto no Meada, o sistema de produção da malharia. **Python · FastAPI · 
 
 ## 💼 Experiência
 
-Analista de suporte técnico numa malharia, onde criei o sistema de RH que
+Suporte técnico em uma malharia, onde criei o sistema de RH que
 substituiu as planilhas e desenvolvo, como único desenvolvedor, o sistema de
 gestão da produção, estoque e custos. Antes, analista de suporte numa
 sub-adquirente de meios de pagamento.
