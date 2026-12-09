@@ -72,6 +72,12 @@ ordens de produção.
 
 ### 🚀 Projetos em destaque
 
+- **ReproMend** 🔜 *(em breve open source)*: agente de debug que cuida de
+  cada módulo do sistema. Quando um erro acontece, ele reproduz o bug num
+  teste, corrige dentro do escopo do módulo, valida numa sandbox Docker com
+  PostgreSQL efêmero e entrega um Pull Request comprovado. Self-hosted e
+  agnóstico de modelo de IA (Python + FastAPI + Docker). Em piloto no Meada;
+  o código será liberado como open source em breve.
 - **[Meada · Gestão da produção](https://github.com/Boarreto/meada-sys-case)** 🚧:
   sistema de produção, estoque e custos de uma malharia, com apontamento em
   tempo real, tablets offline e integração com marketplaces (Next.js + FastAPI
