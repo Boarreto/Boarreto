@@ -11,7 +11,7 @@ automatizadas, de ponta a ponta: banco de dados, API e interface.
 
 ---
 
-## 🛡️ Em destaque: ReproMend ·
+## 🛡️ Em destaque: [ReproMend](https://github.com/Boarreto/repromend-case) ·
 
 **Agentes de debug que cuidam de cada módulo do seu sistema.** Quando a aplicação
 lança um erro, o agente do módulo afetado reproduz o bug num teste, corrige dentro
@@ -27,7 +27,7 @@ do escopo dele e só entrega o Pull Request depois que a correção passa na san
 - **Self-hosted e agnóstico de modelo:** API de LLM, modelo local (Ollama) ou modo manual.
 - **Painel web** com a linha do tempo de cada incidente.
 
-Em piloto no Meada, o sistema de produção da malharia. **Python · FastAPI · Docker · PostgreSQL · LiteLLM**
+Em piloto no Meada, o sistema de produção da malharia. 📄 **[Leia o case completo](https://github.com/Boarreto/repromend-case)**.<br/> **Python · FastAPI · Docker · PostgreSQL · LiteLLM**
 
 ---
 
