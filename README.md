@@ -1,83 +1,38 @@
+<div align="center">
+
+<img src="assets/repromend.gif" width="640" alt="Animação em pixel art: um bug entra num módulo de código, o agente do ReproMend reproduz o erro num teste (RED), corrige e passa em lint, unit e contrato (GREEN) e entrega um Pull Request." />
+
 # Olá, eu sou o Vitor Boarreto 👋
 
 Gosto de pegar processos que vivem em planilha e transformá-los em aplicações
 automatizadas, de ponta a ponta: banco de dados, API e interface.
 
-Hoje trabalho em uma malharia, onde criei o sistema de RH que substituiu as
-planilhas e estou desenvolvendo, como único desenvolvedor, um sistema completo
-de gestão da produção, estoque e custos. Também cuido dos lançamentos de
-ordens de produção.
-
-### Linguagens e Tecnologias
-
-<p>
-  <img alt="Python" title="Python" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" />&nbsp;
-  <img alt="FastAPI" title="FastAPI" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" />&nbsp;
-  <img alt="TypeScript" title="TypeScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" />&nbsp;
-  <img alt="Next.js" title="Next.js" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" />&nbsp;
-  <img alt="React" title="React" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" />&nbsp;
-  <img alt="Tailwind CSS" title="Tailwind CSS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" />&nbsp;
-  <img alt="PostgreSQL" title="PostgreSQL" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" />&nbsp;
-  <img alt="Supabase" title="Supabase" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" />&nbsp;
-  <img alt="Docker" title="Docker" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" />
-</p>
+</div>
 
 ---
 
-### 🛠️ Stack
+## 🛡️ Em destaque: ReproMend · *em breve open source*
 
-**Front-end:** Next.js · React · TypeScript · Tailwind CSS · PWA<br/>
-**Back-end:** Python · FastAPI · SQLAlchemy · Alembic · Next.js (Server Actions)<br/>
-**Banco e infra:** PostgreSQL · Supabase · Docker · Docker Compose<br/>
-**Qualidade:** pytest · Vitest · Playwright · GitHub Actions · gitleaks<br/>
-**Dados:** SQL · DBeaver · noções de conciliação via arquivos EDI<br/>
-**Outros:** integrações com APIs REST · uso de agentes de IA no desenvolvimento
+**Agentes de debug que cuidam de cada módulo do seu sistema.** Quando a aplicação
+lança um erro, o agente do módulo afetado reproduz o bug num teste, corrige dentro
+do escopo dele e só entrega o Pull Request depois que a correção passa na sandbox.
 
-(e estudando .NET e C# desenvolvendo sistema de academia)
+| Etapa | O que acontece |
+| :--- | :--- |
+| 🔴 **RED** | O agente escreve um teste que falha com a mesma exceção. Sem reproduzir, nada é corrigido. |
+| 🟢 **GREEN** | A correção roda numa sandbox Docker isolada, com PostgreSQL efêmero: lint, teste de reprodução, testes unitários e de contrato com os módulos vizinhos. |
+| 📬 **PR** | Pull Request com o teste de regressão e o patch, para revisão humana; o invariante aprendido vai para a memória do módulo. |
+
+- **Escopo declarativo:** cada agente só enxerga e só altera os arquivos do seu módulo (`agent-scope.yaml`).
+- **Self-hosted e agnóstico de modelo:** API de LLM, modelo local (Ollama) ou modo manual.
+- **Painel web** com a linha do tempo de cada incidente.
+
+Em piloto no Meada, o sistema de produção da malharia. **Python · FastAPI · Docker · PostgreSQL · LiteLLM**
 
 ---
 
-### 💼 Experiência
+## 🚀 Outros projetos
 
-**Malharia (atual)**: *Analista de suporte técnico*
-- **Sistema de gestão da produção (em desenvolvimento):** sistema próprio para
-  substituir o ERP têxtil nas áreas de produção, corte, estoque e custos. OP
-  digital com tablets e etiquetas QR, apontamento de tempo em tempo real com
-  interrupções, integração com Shopee e Mercado Livre e custeio por operação
-  para chegar ao lucro real por peça. Fiz o plano de implementação, a
-  arquitetura e o registro de decisões, e conduzo o desenvolvimento.
-- **Sistema de RH:** desenvolvi um sistema novo para o RH, que antes
-  trabalhava com planilhas. Hoje faço a manutenção e a evolução dele.
-- **Ordens de produção:** responsável pelos lançamentos de OPs.
-
-**Sub-adquirente de meios de pagamento**: *Analista de suporte*
-- **Estoque de maquininhas (POS):** transformei o controle, que era feito em
-  planilha, numa aplicação web integrada à API do painel do recebedor de
-  pagamentos, em que o vínculo entre máquina física e cliente passou a ser
-  feito exclusivamente pelo estoque.
-- **Backend de plataforma de telemedicina:** desenvolvi a API em
-  Python/FastAPI integrada ao Supabase: autenticação por magic link (Resend),
-  validação de CPF e cálculo automático de faixa etária para definição do plano.
-  Assumi o código com dívida técnica e reestruturei boa parte da arquitetura.
-- **Análise de transações (experiência inicial):** apoio na conciliação,
-  cruzando transações dos arquivos EDI da capturadora com os registros do
-  painel do recebedor e com a tabela de taxas contratuais. Extração dos dados
-  via DBeaver e uso de agentes de IA para analisar grandes volumes de JSON.
-- **Operação e suporte:** preparação de maquininhas para envio e suporte
-  humanizado a clientes, com resolução de problemas nos equipamentos e
-  esclarecimento de dúvidas sobre liquidações e transações de lotes SLC.
-
-🖥️:Também possuo muita experiência em montagem e manutenção de computadores.
----
-
-### 🚀 Projetos em destaque
-
-- **ReproMend** 🔜 *(em breve open source)*: agente de debug que cuida de
-  cada módulo do sistema. Quando um erro acontece, ele reproduz o bug num
-  teste, corrige dentro do escopo do módulo, valida numa sandbox Docker com
-  PostgreSQL efêmero e entrega um Pull Request comprovado. Self-hosted e
-  agnóstico de modelo de IA (Python + FastAPI + Docker). Em piloto no Meada;
-  o código será liberado como open source em breve.
 - **[Meada · Gestão da produção](https://github.com/Boarreto/meada-sys-case)** 🚧:
   sistema de produção, estoque e custos de uma malharia, com apontamento em
   tempo real, tablets offline e integração com marketplaces (Next.js + FastAPI
@@ -92,3 +47,39 @@ ordens de produção.
   pagamentos (Next.js + Supabase).
 - **[Guitarra Herói](https://github.com/Boarreto/Guitarra-Heroi-1.8)**: jogo de
   ritmo em Python, desenvolvido na faculdade (POO).
+
+---
+
+## 🛠️ Stack
+
+<p>
+  <img alt="Python" title="Python" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" />&nbsp;
+  <img alt="FastAPI" title="FastAPI" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" />&nbsp;
+  <img alt="TypeScript" title="TypeScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" />&nbsp;
+  <img alt="Next.js" title="Next.js" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" />&nbsp;
+  <img alt="React" title="React" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" />&nbsp;
+  <img alt="Tailwind CSS" title="Tailwind CSS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" />&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" />&nbsp;
+  <img alt="Supabase" title="Supabase" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" />&nbsp;
+  <img alt="Docker" title="Docker" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" />
+</p>
+
+**Front-end:** Next.js · React · TypeScript · Tailwind CSS · PWA<br/>
+**Back-end:** Python · FastAPI · SQLAlchemy · Alembic · Next.js (Server Actions)<br/>
+**Banco e infra:** PostgreSQL · Supabase · Docker · Docker Compose<br/>
+**Qualidade:** pytest · Vitest · Playwright · GitHub Actions · gitleaks<br/>
+**Dados:** SQL · DBeaver · noções de conciliação via arquivos EDI<br/>
+**Outros:** integrações com APIs REST · uso de agentes de IA no desenvolvimento
+
+(e estudando .NET e C# desenvolvendo sistema de academia)
+
+---
+
+## 💼 Experiência
+
+Analista de suporte técnico numa malharia, onde criei o sistema de RH que
+substituiu as planilhas e desenvolvo, como único desenvolvedor, o sistema de
+gestão da produção, estoque e custos. Antes, analista de suporte numa
+sub-adquirente de meios de pagamento.
+
+📄 **Trajetória completa em [experiencia-profissional](https://github.com/Boarreto/experiencia-profissional).**
