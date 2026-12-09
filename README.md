@@ -35,8 +35,8 @@ Em piloto no Meada, o sistema de produção da malharia. **Python · FastAPI · 
 
 - **[Meada · Gestão da produção](https://github.com/Boarreto/meada-sys-case)** 🚧:
   sistema de produção, estoque e custos de uma malharia, com apontamento em
-  tempo real, tablets offline e integração com marketplaces (Next.js + FastAPI
-  + PostgreSQL). Código privado; o repositório traz o case, atualizado a cada
+  tempo real, tablets offline e integração com marketplaces (Next.js + FastAPI +
+  PostgreSQL). Código privado; o repositório traz o case, atualizado a cada
   fase concluída.
 - **[Sistema de RH](https://github.com/Boarreto/sistema-rh-case)**: sistema
   interno que substituiu as planilhas do RH de uma malharia. Código privado;
