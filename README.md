@@ -1,12 +1,6 @@
 <div align="center">
 
 <img src="assets/repromend.gif" width="640" alt="Animação em pixel art: um bug entra num módulo de código, o agente do ReproMend reproduz o erro num teste (RED), corrige e passa em lint, unit e contrato (GREEN) e entrega um Pull Request." />
-
-# Olá, eu sou o Vitor Boarreto 👋
-
-Gosto de pegar processos que vivem em planilha e transformá-los em aplicações
-automatizadas, de ponta a ponta: banco de dados, API e interface.
-
 </div>
 
 ---
