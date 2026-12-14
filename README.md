@@ -11,7 +11,7 @@ automatizadas, de ponta a ponta: banco de dados, API e interface.
 
 ---
 
-## 🛡️ Em destaque: [ReproMend](https://github.com/Boarreto/repromend-case) ·
+## 🛡️ Em destaque: [ReproMend](https://github.com/Boarreto/repromend) ·
 
 **Agentes de debug que cuidam de cada módulo do seu sistema.** Quando a aplicação
 lança um erro, o agente do módulo afetado reproduz o bug num teste, corrige dentro
